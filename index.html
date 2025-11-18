@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>天赋测试网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>天赋测试</h1>
+            <p>发现你的潜在天赋</p>
+        </header>
+
+        <main>
+            <div id="intro-screen" class="screen active">
+                <h2>欢迎参加天赋测试</h2>
+                <p>本测试包含40道题目，涉及10种不同的天赋类型。请根据你的真实情况选择最符合你的选项。</p>
+                <button id="start-test">开始测试</button>
+            </div>
+
+            <div id="test-screen" class="screen">
+                <div class="progress-container">
+                    <div id="progress-bar"></div>
+                    <p id="question-count">问题 1/40</p>
+                </div>
+                <div class="question-container">
+                    <h3 id="question-category"></h3>
+                    <h4 id="question-text"></h4>
+                    <div id="options-container"></div>
+                </div>
+                <div class="navigation-buttons">
+                    <button id="prev-question" disabled>上一题</button>
+                    <button id="next-question">下一题</button>
+                </div>
+            </div>
+
+            <div id="results-screen" class="screen">
+                <h2>你的天赋测试结果</h2>
+                <div id="results-chart-container">
+                    <canvas id="results-chart"></canvas>
+                </div>
+                <div id="results-summary" class="results-summary"></div>
+                <div id="results-details"></div>
+                <button id="restart-test">重新测试</button>
+            </div>
+        </main>
+
+        <footer>
+            <p>天赋测试 &copy; 2025</p>
+        </footer>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
